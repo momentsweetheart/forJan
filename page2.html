@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Jan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --deep-green:#7bd39e;
+  --accent-green:#3075ad;
+  --soft-pink:#f5b8ca;
+  --soft-yellow:#f5e6a3;
+}
+
+body{
+    margin:0;
+    font-family:'Inter', sans-serif;
+    position:relative;
+    min-height:100vh;
+  
+}
+
+body::before{
+    content:"";
+    inset:0;
+    position: fixed;
+    background:url("jpeg") center/cover no-repeat;
+    filter:blur(3px);
+    transform:scale(1.1);
+    z-index:-1;
+}
+
+
+.container{
+  max-width:700px;
+  margin:auto;
+  text-align: center;
+  color: #0c3161;
+}
+
+h1{
+  font-family:'Playfair Display', serif;
+  text-align:center;
+  margin-bottom:50px;
+  color: #db8cd1;
+  text-shadow: 0px 2px 5px #460a4e;
+  margin-top: 50px;
+}
+
+li{
+  margin-bottom:20px;
+  font-size:17px;
+  padding:12px 25px;
+  border-left:4px solid var(--accent-green);
+  background:linear-gradient(90deg,var(--soft-yellow),var(--soft-pink));
+  border-radius:25px;
+  opacity:0;
+  transform:translateY(10px);
+  animation:fadeUp 0.6s forwards;
+  display: inline-block;
+  margin-bottom: 12px auto;
+
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+li:nth-child(1){animation-delay:0.2s;}
+li:nth-child(2){animation-delay:0.4s;}
+li:nth-child(3){animation-delay:0.6s;}
+li:nth-child(4){animation-delay:0.8s;}
+li:nth-child(5){animation-delay:1s;}
+li:nth-child(6){animation-delay:1.2s;}
+li:nth-child(7){animation-delay:1.4s;}
+li:nth-child(8){animation-delay:1.6s;}
+li:nth-child(9){animation-delay:1.8s;}
+li:nth-child(10){animation-delay:2s;}
+
+button{
+  display:block;
+  margin:30px auto 0;
+  padding:12px 28px;
+  border:none;
+  border-radius:30px;
+  background:#1d5297;
+  color:rgb(215, 228, 240);
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+  background:#f068ce;
+  color: #082d5c;
+
+}
+
+@keyframes fadeUp{
+  to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Things I like about you ✨</h1>
+
+  <ul style="list-style:none; padding:0;">
+   <li>The way you make me laugh without even trying.</li>
+        <li>How calm and relaxed you are.</li>
+        <li>The way you look at me.</li>
+        <li>Your clean, soft scent.</li>
+        <li>Your beautiful hands.</li>
+        <li>How easy it feels to talk to you.</li>
+         <li>How naturally you take care of me.</li>
+         <li>The warmth of your hugs (yes, I noticed).</li>
+        <li>You make me feel special, even in public.</li>
+        <li>How I feel when I’m next you.</li>
+  </ul>
+
+  <button onclick="location.href='page3.html'">
+    One more thing…
+  </button>
+</div>
+
+</body>
+</html>
+
